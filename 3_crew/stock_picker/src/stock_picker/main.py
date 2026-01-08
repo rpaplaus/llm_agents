@@ -14,7 +14,7 @@ def run():
     Run the research crew.
     """
     inputs = {
-        'sector': 'Technology',
+        'sector': 'Telecomunications',
         "current_date": str(datetime.now())
     }
 
